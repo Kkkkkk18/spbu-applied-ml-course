@@ -1,5 +1,8 @@
 Прикладные задачи машинного обучения
 
+- ДЗ № 1. Классификация изображений — [Ноутбук с решением](https://github.com/Kkkkkk18/spbu-applied-ml-course/blob/hw1_stl10/hw1/hw1_stl10.ipynb)
+- ДЗ № 2. Агрегация асессорских оценок релевантности — [Ноутбук с решением](https://github.com/Kkkkkk18/spbu-applied-ml-course/blob/hw2_relevance_aggregation/hw2/hw2_relevance_aggregation.ipynb)
+
 ДЗ # 1. Классификация изображений
 
 **Задание.** Найти и согласовать со мной датасет.
